@@ -48,6 +48,7 @@
     "vitest": "5.0.5"
   },
   "scripts": {
+    "lint": "biome check .",
     "test": "vitest --run",
     "test:watch": "vitest",
     "coverage": "vitest --coverage --run",
