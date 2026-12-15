@@ -74,8 +74,8 @@ local-notes/
 # 1Password CLI directory scope config
 .op/
 
-# pnpm store created by the bind-mounted DevContainer
-.pnpm-store/
+# Worktrees of Claude Code, each with its own DevContainer
+.claude/worktrees/
 
 # AI agent harness files
 **/.claude/**/*.local.*
