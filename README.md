@@ -133,6 +133,7 @@ import {
 ## Coordinate System
 
 The controller uses spherical coordinates:
+
 - **Radius**: Distance from target (> 0)
 - **Phi**: Vertical rotation (0 to π, where 0 = North Pole, π = South Pole)
 - **Theta**: Horizontal rotation (-π to π, where 0 = positive Z axis)
