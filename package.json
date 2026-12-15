@@ -39,13 +39,13 @@
     "@masatomakino/demo-showcase": "^0.1.2",
     "@tweenjs/tween.js": "^25.0.0",
     "@types/three": "^0.187.0",
-    "@vitest/coverage-istanbul": "5.0.5",
+    "@vitest/coverage-istanbul": "5.1.2",
     "eventemitter3": "^5.0.1",
     "jsdom": "^31.0.1",
     "lil-gui": "^0.21.0",
     "three": "^0.187.0",
     "typescript": "^7.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   },
   "scripts": {
     "lint": "biome check .",
