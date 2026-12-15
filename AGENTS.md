@@ -12,4 +12,4 @@ Run `pnpm` and `node` only inside the DevContainer, through `devcontainer exec -
 
 Each worktree has its own DevContainer. In a new worktree, run `devcontainer up --workspace-folder .` once before the other commands.
 
-The pre-commit hook formats staged files with Biome in the container and stages them again. For a partially staged file, the hook stages the whole file, including unstaged changes.
+The pre-commit hook fixes and lints staged files with Biome in the container and stages them again. A lint error stops the commit. For a partially staged file, the hook stages the whole file, including unstaged changes.
