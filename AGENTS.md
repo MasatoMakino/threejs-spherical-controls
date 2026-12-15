@@ -10,4 +10,6 @@ The library runs in browsers, bundled with Three.js. Node.js execution is out of
 
 Run `pnpm` and `node` only inside the DevContainer, through `devcontainer exec --workspace-folder .`. Do not run them on the host. The container has no Git, so run Git on the host.
 
+Each worktree has its own DevContainer. In a new worktree, run `devcontainer up --workspace-folder .` once before the other commands.
+
 The pre-commit hook formats staged files with Biome in the container and stages them again. For a partially staged file, the hook stages the whole file, including unstaged changes.
